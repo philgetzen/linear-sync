@@ -1,0 +1,24 @@
+{
+  "defaultTeam": "Engineering",
+  "commitDepth": 20,
+  "projectMappings": {
+    "src/api/": "API Layer",
+    "src/auth/": "Authentication",
+    "src/components/": "Frontend"
+  },
+  "defaultLabels": {
+    "bugfix": ["Bug"],
+    "feature": ["Feature"],
+    "improvement": ["Improvement"]
+  },
+  "teamRouting": {
+    "backend": "Engineering",
+    "design": "Design"
+  },
+  "ignorePatterns": [
+    "package-lock.json",
+    "yarn.lock",
+    ".github/",
+    "dist/"
+  ]
+}
